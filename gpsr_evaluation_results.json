@@ -1,0 +1,164 @@
+{
+  "dataset": "GPSR (RoboCup)",
+  "split": "validation",
+  "n_examples": 178,
+  "n_intents": 11,
+  "results": {
+    "C0_deterministic": {
+      "accuracy": 0.20786516853932585,
+      "intent_stats": {
+        "bring": {
+          "correct": 35,
+          "total": 48
+        },
+        "go": {
+          "correct": 1,
+          "total": 1
+        },
+        "put": {
+          "correct": 0,
+          "total": 14
+        },
+        "say": {
+          "correct": 0,
+          "total": 83
+        },
+        "guide": {
+          "correct": 0,
+          "total": 7
+        },
+        "find": {
+          "correct": 0,
+          "total": 12
+        },
+        "pour": {
+          "correct": 0,
+          "total": 2
+        },
+        "lambda": {
+          "correct": 0,
+          "total": 2
+        },
+        "count": {
+          "correct": 0,
+          "total": 3
+        },
+        "follow": {
+          "correct": 1,
+          "total": 4
+        },
+        "sequence": {
+          "correct": 0,
+          "total": 2
+        }
+      }
+    },
+    "C0b_svm": {
+      "accuracy": 0.797752808988764,
+      "intent_stats": {
+        "bring": {
+          "correct": 44,
+          "total": 48
+        },
+        "go": {
+          "correct": 0,
+          "total": 1
+        },
+        "put": {
+          "correct": 6,
+          "total": 14
+        },
+        "say": {
+          "correct": 82,
+          "total": 83
+        },
+        "guide": {
+          "correct": 2,
+          "total": 7
+        },
+        "find": {
+          "correct": 4,
+          "total": 12
+        },
+        "pour": {
+          "correct": 2,
+          "total": 2
+        },
+        "lambda": {
+          "correct": 0,
+          "total": 2
+        },
+        "count": {
+          "correct": 0,
+          "total": 3
+        },
+        "follow": {
+          "correct": 2,
+          "total": 4
+        },
+        "sequence": {
+          "correct": 0,
+          "total": 2
+        }
+      }
+    },
+    "C1_micro_llm": {
+      "accuracy": 0.8426966292134831,
+      "intent_stats": {
+        "bring": {
+          "correct": 41,
+          "total": 48
+        },
+        "go": {
+          "correct": 0,
+          "total": 1
+        },
+        "put": {
+          "correct": 10,
+          "total": 14
+        },
+        "say": {
+          "correct": 78,
+          "total": 83
+        },
+        "guide": {
+          "correct": 4,
+          "total": 7
+        },
+        "find": {
+          "correct": 8,
+          "total": 12
+        },
+        "pour": {
+          "correct": 2,
+          "total": 2
+        },
+        "lambda": {
+          "correct": 2,
+          "total": 2
+        },
+        "count": {
+          "correct": 1,
+          "total": 3
+        },
+        "follow": {
+          "correct": 2,
+          "total": 4
+        },
+        "sequence": {
+          "correct": 2,
+          "total": 2
+        }
+      }
+    }
+  },
+  "error_reduction": {
+    "C0b_vs_C0": 0.7446808510638298,
+    "C1_vs_C0": 0.801418439716312,
+    "C1_vs_C0b": 0.22222222222222215
+  },
+  "statistical_tests": {
+    "C0b_vs_C0": {
+      "statistic": 99.22935779816514,
+      "p_value": 0.0,
+      "significant": 

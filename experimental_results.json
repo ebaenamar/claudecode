@@ -1,0 +1,697 @@
+{
+  "config": {
+    "name": "Quantization Methods Comparison",
+    "methods": [
+      "basic_int4",
+      "gptq",
+      "awq",
+      "smoothquant"
+    ],
+    "distributions": [
+      "normal",
+      "mixture",
+      "pretrained_like"
+    ],
+    "layer_sizes": [
+      [
+        512,
+        512
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "num_trials": 5
+  },
+  "raw_trials": [
+    {
+      "trial_id": 0,
+      "layer_size": [
+        512,
+        512
+      ],
+      "distribution": "normal",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 1,
+      "layer_size": [
+        512,
+        512
+      ],
+      "distribution": "normal",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 2,
+      "layer_size": [
+        512,
+        512
+      ],
+      "distribution": "normal",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 3,
+      "layer_size": [
+        512,
+        512
+      ],
+      "distribution": "normal",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 4,
+      "layer_size": [
+        512,
+        512
+      ],
+      "distribution": "normal",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 0,
+      "layer_size": [
+        1024,
+        1024
+      ],
+      "distribution": "normal",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 1,
+      "layer_size": [
+        1024,
+        1024
+      ],
+      "distribution": "normal",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 2,
+      "layer_size": [
+        1024,
+        1024
+      ],
+      "distribution": "normal",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 3,
+      "layer_size": [
+        1024,
+        1024
+      ],
+      "distribution": "normal",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 4,
+      "layer_size": [
+        1024,
+        1024
+      ],
+      "distribution": "normal",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 0,
+      "layer_size": [
+        512,
+        512
+      ],
+      "distribution": "mixture",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 1,
+      "layer_size": [
+        512,
+        512
+      ],
+      "distribution": "mixture",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 2,
+      "layer_size": [
+        512,
+        512
+      ],
+      "distribution": "mixture",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 3,
+      "layer_size": [
+        512,
+        512
+      ],
+      "distribution": "mixture",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 4,
+      "layer_size": [
+        512,
+        512
+      ],
+      "distribution": "mixture",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 0,
+      "layer_size": [
+        1024,
+        1024
+      ],
+      "distribution": "mixture",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 1,
+      "layer_size": [
+        1024,
+        1024
+      ],
+      "distribution": "mixture",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 2,
+      "layer_size": [
+        1024,
+        1024
+      ],
+      "distribution": "mixture",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 3,
+      "layer_size": [
+        1024,
+        1024
+      ],
+      "distribution": "mixture",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 4,
+      "layer_size": [
+        1024,
+        1024
+      ],
+      "distribution": "mixture",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 0,
+      "layer_size": [
+        512,
+        512
+      ],
+      "distribution": "pretrained_like",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 1,
+      "layer_size": [
+        512,
+        512
+      ],
+      "distribution": "pretrained_like",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 2,
+      "layer_size": [
+        512,
+        512
+      ],
+      "distribution": "pretrained_like",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 3,
+      "layer_size": [
+        512,
+        512
+      ],
+      "distribution": "pretrained_like",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 4,
+      "layer_size": [
+        512,
+        512
+      ],
+      "distribution": "pretrained_like",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 0,
+      "layer_size": [
+        1024,
+        1024
+      ],
+      "distribution": "pretrained_like",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 1,
+      "layer_size": [
+        1024,
+        1024
+      ],
+      "distribution": "pretrained_like",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 2,
+      "layer_size": [
+        1024,
+        1024
+      ],
+      "distribution": "pretrained_like",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 3,
+      "layer_size": [
+        1024,
+        1024
+      ],
+      "distribution": "pretrained_like",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    },
+    {
+      "trial_id": 4,
+      "layer_size": [
+        1024,
+        1024
+      ],
+      "distribution": "pretrained_like",
+      "results": {
+        "basic_int4": {
+          "error": "name 'original' is not defined"
+        },
+        "gptq": {
+          "error": "name 'original' is not defined"
+        },
+        "awq": {
+          "error": "name 'original' is not defined"
+        },
+        "smoothquant": {
+          "error": "name 'original' is not defined"
+        }
+      }
+    }
+  ],
+  "aggregated_results": {
+    "normal_512x512": {},
+    "normal_1024x1024": {},
+    "mixture_512x512": {},
+    "mixture_1024x1024": {},
+    "pretrained_like_512x512": {},
+    "pretrained_like_1024x1024": {}
+  }
+}

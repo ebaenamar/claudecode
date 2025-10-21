@@ -1,0 +1,1187 @@
+{
+  "scenarios": {
+    "S1_stable": {
+      "C0_deterministic": {
+        "correct": 52,
+        "total": 60,
+        "parsed": 55,
+        "cloud_calls": 0,
+        "errors_by_type": [
+          {
+            "time_step": 3,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 5,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 8,
+            "connectivity": "good",
+            "true": "conditional_action",
+            "pred": "ping_base",
+            "noise": 0.0
+          },
+          {
+            "time_step": 9,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 19,
+            "connectivity": "good",
+            "true": "conditional_action",
+            "pred": "ping_base",
+            "noise": 0.1
+          },
+          {
+            "time_step": 31,
+            "connectivity": "good",
+            "true": "conditional_action",
+            "pred": "ping_base",
+            "noise": 0.1
+          },
+          {
+            "time_step": 49,
+            "connectivity": "good",
+            "true": "move_to",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 51,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.0
+          }
+        ],
+        "accuracy": 0.8666666666666667,
+        "availability": 0.9166666666666666,
+        "effective_accuracy": 0.8666666666666667,
+        "uplink_reduction": 1.0
+      },
+      "C0b_svm": {
+        "correct": 60,
+        "total": 60,
+        "parsed": 60,
+        "cloud_calls": 0,
+        "errors_by_type": [],
+        "accuracy": 1.0,
+        "availability": 1.0,
+        "effective_accuracy": 1.0,
+        "uplink_reduction": 1.0
+      },
+      "C1_micro_llm": {
+        "correct": 48,
+        "total": 60,
+        "parsed": 60,
+        "cloud_calls": 0,
+        "errors_by_type": [
+          {
+            "time_step": 3,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "capture_image",
+            "noise": 0.1
+          },
+          {
+            "time_step": 7,
+            "connectivity": "good",
+            "true": "scan_soil",
+            "pred": "capture_image",
+            "noise": 0.1
+          },
+          {
+            "time_step": 9,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "capture_image",
+            "noise": 0.3
+          },
+          {
+            "time_step": 15,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "capture_image",
+            "noise": 0.1
+          },
+          {
+            "time_step": 17,
+            "connectivity": "good",
+            "true": "move_to",
+            "pred": "conditional_action",
+            "noise": 0.0
+          },
+          {
+            "time_step": 28,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "move_to",
+            "noise": 0.0
+          },
+          {
+            "time_step": 32,
+            "connectivity": "good",
+            "true": "scan_soil",
+            "pred": "move_to",
+            "noise": 0.3
+          },
+          {
+            "time_step": 35,
+            "connectivity": "good",
+            "true": "move_to",
+            "pred": "capture_image",
+            "noise": 0.1
+          },
+          {
+            "time_step": 37,
+            "connectivity": "good",
+            "true": "capture_image",
+            "pred": "conditional_action",
+            "noise": 0.0
+          },
+          {
+            "time_step": 40,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "capture_image",
+            "noise": 0.3
+          },
+          {
+            "time_step": 51,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "conditional_action",
+            "noise": 0.0
+          },
+          {
+            "time_step": 54,
+            "connectivity": "good",
+            "true": "capture_image",
+            "pred": "ping_base",
+            "noise": 0.1
+          }
+        ],
+        "accuracy": 0.8,
+        "availability": 1.0,
+        "effective_accuracy": 0.8,
+        "uplink_reduction": 1.0
+      },
+      "C2_cloud_api": {
+        "correct": 54,
+        "total": 60,
+        "parsed": 60,
+        "cloud_calls": 60,
+        "errors_by_type": [
+          {
+            "time_step": 11,
+            "connectivity": "good",
+            "true": "move_to",
+            "pred": "scan_soil",
+            "noise": 0.1
+          },
+          {
+            "time_step": 15,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "capture_image",
+            "noise": 0.1
+          },
+          {
+            "time_step": 28,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "move_to",
+            "noise": 0.0
+          },
+          {
+            "time_step": 39,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "capture_image",
+            "noise": 0.0
+          },
+          {
+            "time_step": 40,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "capture_image",
+            "noise": 0.3
+          },
+          {
+            "time_step": 46,
+            "connectivity": "good",
+            "true": "scan_soil",
+            "pred": "move_to",
+            "noise": 0.1
+          }
+        ],
+        "accuracy": 0.9,
+        "availability": 1.0,
+        "effective_accuracy": 0.9,
+        "uplink_reduction": 0.0
+      }
+    },
+    "S2_intermittent": {
+      "C0_deterministic": {
+        "correct": 52,
+        "total": 60,
+        "parsed": 55,
+        "cloud_calls": 0,
+        "errors_by_type": [
+          {
+            "time_step": 3,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 5,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 8,
+            "connectivity": "good",
+            "true": "conditional_action",
+            "pred": "ping_base",
+            "noise": 0.0
+          },
+          {
+            "time_step": 9,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 19,
+            "connectivity": "good",
+            "true": "conditional_action",
+            "pred": "ping_base",
+            "noise": 0.1
+          },
+          {
+            "time_step": 31,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "ping_base",
+            "noise": 0.1
+          },
+          {
+            "time_step": 49,
+            "connectivity": "offline",
+            "true": "move_to",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 51,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.0
+          }
+        ],
+        "accuracy": 0.8666666666666667,
+        "availability": 0.9166666666666666,
+        "effective_accuracy": 0.8666666666666667,
+        "uplink_reduction": 1.0
+      },
+      "C0b_svm": {
+        "correct": 60,
+        "total": 60,
+        "parsed": 60,
+        "cloud_calls": 0,
+        "errors_by_type": [],
+        "accuracy": 1.0,
+        "availability": 1.0,
+        "effective_accuracy": 1.0,
+        "uplink_reduction": 1.0
+      },
+      "C1_micro_llm": {
+        "correct": 51,
+        "total": 60,
+        "parsed": 60,
+        "cloud_calls": 0,
+        "errors_by_type": [
+          {
+            "time_step": 1,
+            "connectivity": "good",
+            "true": "capture_image",
+            "pred": "move_to",
+            "noise": 0.3
+          },
+          {
+            "time_step": 15,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "capture_image",
+            "noise": 0.1
+          },
+          {
+            "time_step": 20,
+            "connectivity": "poor",
+            "true": "scan_soil",
+            "pred": "ping_base",
+            "noise": 0.3
+          },
+          {
+            "time_step": 23,
+            "connectivity": "poor",
+            "true": "scan_soil",
+            "pred": "conditional_action",
+            "noise": 0.3
+          },
+          {
+            "time_step": 25,
+            "connectivity": "poor",
+            "true": "scan_soil",
+            "pred": "move_to",
+            "noise": 0.3
+          },
+          {
+            "time_step": 40,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "capture_image",
+            "noise": 0.3
+          },
+          {
+            "time_step": 44,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "conditional_action",
+            "noise": 0.1
+          },
+          {
+            "time_step": 54,
+            "connectivity": "good",
+            "true": "capture_image",
+            "pred": "ping_base",
+            "noise": 0.1
+          },
+          {
+            "time_step": 57,
+            "connectivity": "good",
+            "true": "ping_base",
+            "pred": "capture_image",
+            "noise": 0.0
+          }
+        ],
+        "accuracy": 0.85,
+        "availability": 1.0,
+        "effective_accuracy": 0.85,
+        "uplink_reduction": 1.0
+      },
+      "C2_cloud_api": {
+        "correct": 32,
+        "total": 60,
+        "parsed": 34,
+        "cloud_calls": 34,
+        "errors_by_type": [
+          {
+            "time_step": 1,
+            "connectivity": "good",
+            "true": "capture_image",
+            "pred": "ping_base",
+            "noise": 0.3
+          },
+          {
+            "time_step": 7,
+            "connectivity": "good",
+            "true": "scan_soil",
+            "pred": "move_to",
+            "noise": 0.1
+          },
+          {
+            "time_step": 20,
+            "connectivity": "poor",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 22,
+            "connectivity": "poor",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 23,
+            "connectivity": "poor",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 25,
+            "connectivity": "poor",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 27,
+            "connectivity": "poor",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 29,
+            "connectivity": "poor",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 30,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 31,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 32,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 33,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 34,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 35,
+            "connectivity": "offline",
+            "true": "move_to",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 36,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 37,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 38,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 39,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 40,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 41,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 42,
+            "connectivity": "offline",
+            "true": "move_to",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 43,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 44,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 45,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 46,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 47,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 48,
+            "connectivity": "offline",
+            "true": "move_to",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 49,
+            "connectivity": "offline",
+            "true": "move_to",
+            "pred": "NONE",
+            "noise": 0.0
+          }
+        ],
+        "accuracy": 0.5333333333333333,
+        "availability": 0.5666666666666667,
+        "effective_accuracy": 0.5333333333333333,
+        "uplink_reduction": 0.0
+      }
+    },
+    "S3_offline": {
+      "C0_deterministic": {
+        "correct": 52,
+        "total": 60,
+        "parsed": 55,
+        "cloud_calls": 0,
+        "errors_by_type": [
+          {
+            "time_step": 3,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 5,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 8,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "ping_base",
+            "noise": 0.0
+          },
+          {
+            "time_step": 9,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 19,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "ping_base",
+            "noise": 0.1
+          },
+          {
+            "time_step": 31,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "ping_base",
+            "noise": 0.1
+          },
+          {
+            "time_step": 49,
+            "connectivity": "offline",
+            "true": "move_to",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 51,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.0
+          }
+        ],
+        "accuracy": 0.8666666666666667,
+        "availability": 0.9166666666666666,
+        "effective_accuracy": 0.8666666666666667,
+        "uplink_reduction": 1.0
+      },
+      "C0b_svm": {
+        "correct": 60,
+        "total": 60,
+        "parsed": 60,
+        "cloud_calls": 0,
+        "errors_by_type": [],
+        "accuracy": 1.0,
+        "availability": 1.0,
+        "effective_accuracy": 1.0,
+        "uplink_reduction": 1.0
+      },
+      "C1_micro_llm": {
+        "correct": 53,
+        "total": 60,
+        "parsed": 60,
+        "cloud_calls": 0,
+        "errors_by_type": [
+          {
+            "time_step": 5,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "conditional_action",
+            "noise": 0.3
+          },
+          {
+            "time_step": 10,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "conditional_action",
+            "noise": 0.1
+          },
+          {
+            "time_step": 23,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "move_to",
+            "noise": 0.3
+          },
+          {
+            "time_step": 26,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "scan_soil",
+            "noise": 0.3
+          },
+          {
+            "time_step": 27,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "move_to",
+            "noise": 0.3
+          },
+          {
+            "time_step": 47,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "ping_base",
+            "noise": 0.1
+          },
+          {
+            "time_step": 52,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "move_to",
+            "noise": 0.1
+          }
+        ],
+        "accuracy": 0.8833333333333333,
+        "availability": 1.0,
+        "effective_accuracy": 0.8833333333333333,
+        "uplink_reduction": 1.0
+      },
+      "C2_cloud_api": {
+        "correct": 0,
+        "total": 60,
+        "parsed": 0,
+        "cloud_calls": 0,
+        "errors_by_type": [
+          {
+            "time_step": 0,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 1,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 2,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 3,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 4,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 5,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 6,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 7,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 8,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 9,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 10,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 11,
+            "connectivity": "offline",
+            "true": "move_to",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 12,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 13,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 14,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 15,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 16,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 17,
+            "connectivity": "offline",
+            "true": "move_to",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 18,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 19,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 20,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 21,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 22,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 23,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 24,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 25,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 26,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 27,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 28,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 29,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 30,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 31,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 32,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 33,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 34,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 35,
+            "connectivity": "offline",
+            "true": "move_to",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 36,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 37,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 38,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 39,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 40,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 41,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 42,
+            "connectivity": "offline",
+            "true": "move_to",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 43,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 44,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 45,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 46,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 47,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 48,
+            "connectivity": "offline",
+            "true": "move_to",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 49,
+            "connectivity": "offline",
+            "true": "move_to",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 50,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 51,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 52,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 53,
+            "connectivity": "offline",
+            "true": "move_to",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 54,
+            "connectivity": "offline",
+            "true": "capture_image",
+            "pred": "NONE",
+            "noise": 0.1
+          },
+          {
+            "time_step": 55,
+            "connectivity": "offline",
+            "true": "conditional_action",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 56,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.3
+          },
+          {
+            "time_step": 57,
+            "connectivity": "offline",
+            "true": "ping_base",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 58,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.0
+          },
+          {
+            "time_step": 59,
+            "connectivity": "offline",
+            "true": "scan_soil",
+            "pred": "NONE",
+            "noise": 0.3
+          }
+        ],
+        "accuracy": 0.0,
+        "availability": 0.0,
+        "effective_accuracy": 0.0,
+        "uplink_reduction": 0.0
+      }
+    }
+  },
+  "hypotheses": {
+    "H1_error_reduction_40pct": {
+      "pass": false,
+      "measured": -0.12500000000000042,
+      "threshold": 0.4,
+      "details": "C0 error: 13.3%, C1 error: 15.0%"
+    },
+    "H3_uplink_reduction_60pct": {
+      "pass": true,
+      "measured": 1.0,
+      "threshold": 0.6,
+      "details": "C1 reduces uplink by 100.0%"
+    }
+  }
+}
