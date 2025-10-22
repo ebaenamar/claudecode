@@ -5,29 +5,33 @@
 #include <math.h>
 
 tiny_model_t* tiny_model_create(void) {
+    return tiny_model_create_with_dims(MODEL_D_MODEL, MODEL_VOCAB_SIZE, MODEL_MAX_SEQ_LEN);
+}
+
+tiny_model_t* tiny_model_create_with_dims(size_t d_model, size_t vocab_size, size_t max_seq_len) {
     tiny_model_t* model = calloc(1, sizeof(tiny_model_t));
     if (!model) return NULL;
 
-    model->d_model = MODEL_D_MODEL;
-    model->vocab_size = MODEL_VOCAB_SIZE;
-    model->max_seq_len = MODEL_MAX_SEQ_LEN;
+    model->d_model = d_model;
+    model->vocab_size = vocab_size;
+    model->max_seq_len = max_seq_len;
 
     // Allocate embeddings
-    model->token_embeddings = calloc(MODEL_VOCAB_SIZE * MODEL_D_MODEL, sizeof(float));
+    model->token_embeddings = calloc(vocab_size * d_model, sizeof(float));
     if (!model->token_embeddings) {
         tiny_model_free(model);
         return NULL;
     }
 
     // Create norms
-    model->norm1 = rmsnorm_create(MODEL_D_MODEL, 1e-6f);
-    model->norm2 = rmsnorm_create(MODEL_D_MODEL, 1e-6f);
-    model->final_norm = rmsnorm_create(MODEL_D_MODEL, 1e-6f);
+    model->norm1 = rmsnorm_create(d_model, 1e-6f);
+    model->norm2 = rmsnorm_create(d_model, 1e-6f);
+    model->final_norm = rmsnorm_create(d_model, 1e-6f);
 
     // Allocate buffers
-    model->hidden_buf = malloc(MODEL_MAX_SEQ_LEN * MODEL_D_MODEL * sizeof(float));
-    model->attn_buf = malloc(MODEL_D_MODEL * sizeof(float));
-    model->ffn_buf = malloc(MODEL_D_MODEL * 2 * sizeof(float));
+    model->hidden_buf = malloc(max_seq_len * d_model * sizeof(float));
+    model->attn_buf = malloc(d_model * sizeof(float));
+    model->ffn_buf = malloc(d_model * 2 * sizeof(float));
 
     if (!model->norm1 || !model->norm2 || !model->final_norm ||
         !model->hidden_buf || !model->attn_buf || !model->ffn_buf) {

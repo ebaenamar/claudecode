@@ -31,10 +31,11 @@ ALL_OBJ = $(CORE_OBJ) $(MODEL_OBJ) $(INFERENCE_OBJ) $(TOKENIZER_OBJ) $(SIMULATIO
 CHITA32_TARGET = $(BUILD_DIR)/chita32_sim
 TARTAN128_TARGET = $(BUILD_DIR)/tartan128_sim
 CHAT_TARGET = $(BUILD_DIR)/chat_demo
+GEN_TARGET = $(BUILD_DIR)/gen_demo
 
-.PHONY: all clean simulation chita32 tartan128 chat test
+.PHONY: all clean simulation chita32 tartan128 chat gen test
 
-all: simulation chat
+all: simulation chat gen
 
 simulation: chita32 tartan128
 
@@ -43,6 +44,8 @@ chita32: $(CHITA32_TARGET)
 tartan128: $(TARTAN128_TARGET)
 
 chat: $(CHAT_TARGET)
+
+gen: $(GEN_TARGET)
 
 # Create build directories
 $(OBJ_DIR) $(BUILD_DIR):
@@ -65,11 +68,18 @@ $(TARTAN128_TARGET): $(ALL_OBJ) $(OBJ_DIR)/tartan128_main.o | $(BUILD_DIR)
 $(CHAT_TARGET): $(ALL_OBJ) $(OBJ_DIR)/chat_demo.o | $(BUILD_DIR)
 	$(CC) $(ALL_OBJ) $(OBJ_DIR)/chat_demo.o -o $@ $(LDFLAGS)
 
+# Link Generative Demo
+$(GEN_TARGET): $(ALL_OBJ) $(OBJ_DIR)/gen_demo.o | $(BUILD_DIR)
+	$(CC) $(ALL_OBJ) $(OBJ_DIR)/gen_demo.o -o $@ $(LDFLAGS)
+
 # Main executables
 $(OBJ_DIR)/chita32_main.o: $(SRC_DIR)/chita32_main.c | $(OBJ_DIR)
 	$(CC) $(CFLAGS) -I$(SRC_DIR) -c $< -o $@
 
 $(OBJ_DIR)/chat_demo.o: $(SRC_DIR)/chat_demo.c | $(OBJ_DIR)
+	$(CC) $(CFLAGS) -I$(SRC_DIR) -c $< -o $@
+
+$(OBJ_DIR)/gen_demo.o: $(SRC_DIR)/gen_demo.c | $(OBJ_DIR)
 	$(CC) $(CFLAGS) -I$(SRC_DIR) -c $< -o $@
 
 $(OBJ_DIR)/tartan128_main.o: $(SRC_DIR)/tartan128_main.c | $(OBJ_DIR)

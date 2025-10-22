@@ -49,8 +49,11 @@ typedef struct {
 
 } tiny_model_t;
 
-// Create model
+// Create model with default dimensions
 tiny_model_t* tiny_model_create(void);
+
+// Create model with custom dimensions (for loading checkpoints)
+tiny_model_t* tiny_model_create_with_dims(size_t d_model, size_t vocab_size, size_t max_seq_len);
 
 // Free model
 void tiny_model_free(tiny_model_t* model);

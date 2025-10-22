@@ -1,0 +1,115 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{pi0}
+\citation{esp32llm}
+\citation{llama4micro}
+\citation{binaryconnect}
+\citation{ternarynet}
+\citation{tensorrt}
+\citation{ggml}
+\citation{rt1}
+\citation{rt2}
+\citation{pi0}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{1}{section.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {II}Related Work}{1}{section.2}\protected@file@percent }
+\newlabel{sec:related}{{II}{1}{Related Work}{section.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-A}}Transformers on Embedded Systems}{1}{subsection.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-B}}Neural Network Quantization}{1}{subsection.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-C}}Vision-Language-Action Models}{1}{subsection.2.3}\protected@file@percent }
+\citation{openvla}
+\citation{openx}
+\@writefile{toc}{\contentsline {section}{\numberline {III}Chita-32 Architecture}{2}{section.3}\protected@file@percent }
+\newlabel{sec:architecture}{{III}{2}{Chita-32 Architecture}{section.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-A}}Design Philosophy}{2}{subsection.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-B}}Model Specification}{2}{subsection.3.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Chita-32 Model Configuration}}{2}{table.caption.1}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{tab:model_config}{{I}{2}{Chita-32 Model Configuration}{table.caption.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-C}}Architecture Details}{2}{subsection.3.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Chita-32 architecture with single-layer transformer and 2-bit ternary quantized weights. Skip connections (dashed) preserve gradient flow.}}{2}{figure.caption.2}\protected@file@percent }
+\newlabel{fig:architecture}{{1}{2}{Chita-32 architecture with single-layer transformer and 2-bit ternary quantized weights. Skip connections (dashed) preserve gradient flow}{figure.caption.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {IV}2-Bit Ternary Quantization}{2}{section.4}\protected@file@percent }
+\newlabel{sec:quantization}{{IV}{2}{2-Bit Ternary Quantization}{section.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-A}}Quantization Scheme}{2}{subsection.4.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces 2-Bit Encoding Scheme}}{2}{table.caption.3}\protected@file@percent }
+\newlabel{tab:encoding}{{II}{2}{2-Bit Encoding Scheme}{table.caption.3}{}}
+\citation{ste}
+\citation{tinystories}
+\citation{vit}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-B}}Ternary Arithmetic}{3}{subsection.4.2}\protected@file@percent }
+\newlabel{lst:ternary_mul}{{1}{3}{Ternary multiplication (3 cycles vs.\ 10 for FP32)}{lstlisting.1}{}}
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {1}{\ignorespaces Ternary multiplication (3 cycles vs.\ 10 for FP32)}}{3}{lstlisting.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-C}}Quantization-Aware Training}{3}{subsection.4.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Quantization schedule: gradual bit-width reduction followed by quantization-aware training (QAT) with knowledge distillation (KD).}}{3}{figure.caption.4}\protected@file@percent }
+\newlabel{fig:quantization_schedule}{{2}{3}{Quantization schedule: gradual bit-width reduction followed by quantization-aware training (QAT) with knowledge distillation (KD)}{figure.caption.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-D}}Compression Analysis}{3}{subsection.4.4}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces Quantization Comparison}}{3}{table.caption.5}\protected@file@percent }
+\newlabel{tab:compression}{{III}{3}{Quantization Comparison}{table.caption.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {V}Chita-32-VLA: Robotics Extension}{3}{section.5}\protected@file@percent }
+\newlabel{sec:vla}{{V}{3}{Chita-32-VLA: Robotics Extension}{section.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-A}}Architecture Overview}{3}{subsection.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-B}}Vision Encoder}{3}{subsection.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-C}}Action Decoder}{3}{subsection.5.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-D}}Memory Budget}{3}{subsection.5.4}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {IV}{\ignorespaces Chita-32-VLA Memory Breakdown}}{3}{table.caption.7}\protected@file@percent }
+\newlabel{tab:vla_memory}{{IV}{3}{Chita-32-VLA Memory Breakdown}{table.caption.7}{}}
+\citation{bridgedata}
+\citation{tinystories}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Chita-32-VLA pipeline: vision encoder (3.3~KB) + shared transformer (54~KB) + action decoder (336~B) = 95~KB total.}}{4}{figure.caption.6}\protected@file@percent }
+\newlabel{fig:vla_pipeline}{{3}{4}{Chita-32-VLA pipeline: vision encoder (3.3~KB) + shared transformer (54~KB) + action decoder (336~B) = 95~KB total}{figure.caption.6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {VI}Experimental Results}{4}{section.6}\protected@file@percent }
+\newlabel{sec:experiments}{{VI}{4}{Experimental Results}{section.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-A}}Experimental Setup}{4}{subsection.6.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {VI-A}1}Hardware Platform}{4}{subsubsection.6.1.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {VI-A}2}Dataset}{4}{subsubsection.6.1.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-B}}Language Generation Results}{4}{subsection.6.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-C}}Robotics Results}{4}{subsection.6.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-D}}Ablation Studies}{4}{subsection.6.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {VI-D}1}Vision Resolution}{4}{subsubsection.6.4.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {V}{\ignorespaces Pick-and-Place Task Performance (100 trials)}}{4}{table.caption.8}\protected@file@percent }
+\newlabel{tab:robotics_results}{{V}{4}{Pick-and-Place Task Performance (100 trials)}{table.caption.8}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Success rates across different robotics tasks. Chita-32-VLA achieves 7--14\% lower success rates but runs on 187$\times $ cheaper hardware with 96$\times $ better energy efficiency.}}{4}{figure.caption.9}\protected@file@percent }
+\newlabel{fig:success_rate}{{4}{4}{Success rates across different robotics tasks. Chita-32-VLA achieves 7--14\% lower success rates but runs on 187$\times $ cheaper hardware with 96$\times $ better energy efficiency}{figure.caption.9}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {VI-D}2}Transformer Depth}{4}{subsubsection.6.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {VI-D}3}Quantization Bit-width}{4}{subsubsection.6.4.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {VI}{\ignorespaces Vision Resolution Ablation}}{4}{table.caption.10}\protected@file@percent }
+\newlabel{tab:ablation_vision}{{VI}{4}{Vision Resolution Ablation}{table.caption.10}{}}
+\citation{scalinglaws}
+\@writefile{lot}{\contentsline {table}{\numberline {VII}{\ignorespaces Transformer Depth Ablation}}{5}{table.caption.11}\protected@file@percent }
+\newlabel{tab:ablation_depth}{{VII}{5}{Transformer Depth Ablation}{table.caption.11}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {VIII}{\ignorespaces Quantization Bit-width Ablation}}{5}{table.caption.12}\protected@file@percent }
+\newlabel{tab:ablation_quant}{{VIII}{5}{Quantization Bit-width Ablation}{table.caption.12}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-E}}Deployment Case Study}{5}{subsection.6.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VII}Discussion: Ultra-Compact vs Traditional}{5}{section.7}\protected@file@percent }
+\newlabel{sec:discussion}{{VII}{5}{Discussion: Ultra-Compact vs Traditional}{section.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VII-A}}The Scale-First Paradigm Problem}{5}{subsection.7.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VII-B}}When Ultra-Compact Models Win}{5}{subsection.7.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {VII-B}1}Winning Scenarios}{5}{subsubsection.7.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VII-C}}The Accuracy-Efficiency Trade-off}{5}{subsection.7.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Accuracy-efficiency Pareto frontier. Chita-32-VLA achieves 96$\times $ better energy efficiency than RT-1 with 11\% accuracy loss—acceptable for many applications.}}{5}{figure.caption.13}\protected@file@percent }
+\newlabel{fig:pareto}{{5}{5}{Accuracy-efficiency Pareto frontier. Chita-32-VLA achieves 96$\times $ better energy efficiency than RT-1 with 11\% accuracy loss—acceptable for many applications}{figure.caption.13}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VII-D}}The Hybrid Future}{5}{subsection.7.4}\protected@file@percent }
+\bibcite{pi0}{1}
+\bibcite{esp32llm}{2}
+\bibcite{llama4micro}{3}
+\bibcite{binaryconnect}{4}
+\bibcite{ternarynet}{5}
+\bibcite{tensorrt}{6}
+\bibcite{ggml}{7}
+\bibcite{rt1}{8}
+\bibcite{rt2}{9}
+\bibcite{openvla}{10}
+\bibcite{openx}{11}
+\bibcite{vit}{12}
+\bibcite{ste}{13}
+\bibcite{tinystories}{14}
+\bibcite{bridgedata}{15}
+\bibcite{scalinglaws}{16}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VII-E}}Emergent Benefits of Extreme Quantization}{6}{subsection.7.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VII-F}}Limitations}{6}{subsection.7.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VIII}Conclusion}{6}{section.8}\protected@file@percent }
+\newlabel{sec:conclusion}{{VIII}{6}{Conclusion}{section.8}{}}
+\@writefile{toc}{\contentsline {section}{References}{6}{section*.14}\protected@file@percent }
+\gdef \@abspage@last{6}
