@@ -30,16 +30,19 @@ ALL_OBJ = $(CORE_OBJ) $(MODEL_OBJ) $(INFERENCE_OBJ) $(TOKENIZER_OBJ) $(SIMULATIO
 # Targets
 CHITA32_TARGET = $(BUILD_DIR)/chita32_sim
 TARTAN128_TARGET = $(BUILD_DIR)/tartan128_sim
+CHAT_TARGET = $(BUILD_DIR)/chat_demo
 
-.PHONY: all clean simulation chita32 tartan128 test
+.PHONY: all clean simulation chita32 tartan128 chat test
 
-all: simulation
+all: simulation chat
 
 simulation: chita32 tartan128
 
 chita32: $(CHITA32_TARGET)
 
 tartan128: $(TARTAN128_TARGET)
+
+chat: $(CHAT_TARGET)
 
 # Create build directories
 $(OBJ_DIR) $(BUILD_DIR):
@@ -58,8 +61,15 @@ $(CHITA32_TARGET): $(ALL_OBJ) $(OBJ_DIR)/chita32_main.o | $(BUILD_DIR)
 $(TARTAN128_TARGET): $(ALL_OBJ) $(OBJ_DIR)/tartan128_main.o | $(BUILD_DIR)
 	$(CC) $(ALL_OBJ) $(OBJ_DIR)/tartan128_main.o -o $@ $(LDFLAGS)
 
+# Link Chat Demo
+$(CHAT_TARGET): $(ALL_OBJ) $(OBJ_DIR)/chat_demo.o | $(BUILD_DIR)
+	$(CC) $(ALL_OBJ) $(OBJ_DIR)/chat_demo.o -o $@ $(LDFLAGS)
+
 # Main executables
 $(OBJ_DIR)/chita32_main.o: $(SRC_DIR)/chita32_main.c | $(OBJ_DIR)
+	$(CC) $(CFLAGS) -I$(SRC_DIR) -c $< -o $@
+
+$(OBJ_DIR)/chat_demo.o: $(SRC_DIR)/chat_demo.c | $(OBJ_DIR)
 	$(CC) $(CFLAGS) -I$(SRC_DIR) -c $< -o $@
 
 $(OBJ_DIR)/tartan128_main.o: $(SRC_DIR)/tartan128_main.c | $(OBJ_DIR)
@@ -84,8 +94,11 @@ help:
 	@echo "Targets:"
 	@echo "  all         - Build everything (default)"
 	@echo "  simulation  - Build both Chita-32 and Tartán-128"
+	@echo "  chat        - Build interactive chat demo"
 	@echo "  chita32     - Build Chita-32 only"
 	@echo "  tartan128   - Build Tartán-128 only"
 	@echo "  test        - Run test suite"
 	@echo "  clean       - Remove build artifacts"
 	@echo "  help        - Show this help"
+	@echo ""
+	@echo "To chat: make chat && ./build/chat_demo"
