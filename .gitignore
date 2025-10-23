@@ -1,25 +1,31 @@
-# Build artifacts
-build/
-*.o
-*.a
-*.so
-*.dylib
-
-# ESP-IDF
-sdkconfig
-sdkconfig.old
-.config
-
 # Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
+*.so
 .Python
-*.egg-info/
-dist/
 venv/
-.venv/
+env/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.pytest_cache/
+
+# PyTorch
+*.pth
+*.pt
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
 
 # IDE
 .vscode/
@@ -28,14 +34,45 @@ venv/
 *.swo
 *~
 
-# macOS
+# OS
 .DS_Store
+Thumbs.db
 
-# Weights and checkpoints
-weights/*.bin
-checkpoints/
-*.ckpt
+# Model files (large)
+models/*.bin
+!models/README.md
+models/*.pth
+models/*.onnx
 
 # Logs
+logs/
 *.log
-profiling/
+tensorboard/
+wandb/
+
+# Build
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ESP32
+firmware/esp32/build/
+firmware/esp32/sdkconfig
+firmware/esp32/sdkconfig.old
+firmware/esp32/.config
+
+# Generated
+model_weights.h
+*.o
+*.a
+
+# Data
+data/
+datasets/
+*.tfrecord
+
+# Temporary
+tmp/
+temp/
+*.tmp
