@@ -47,23 +47,26 @@ python3 scripts/train_chita32_simple.py \
 ### ESP32 Deployment
 
 ```bash
-# 1. Quantize to 2-bit (1.02 MB → 65 KB)
+# 1. Quantize to 2-bit (1.02 MB → 258 KB int8 ternary)
 python3 scripts/quantize_to_2bit.py \
-  --checkpoint models/chita32_trained.bin \
-  --output models/chita32_2bit.bin
+  --checkpoint models/stories260K.bin \
+  --output models/chita32_2bit_int8.bin \
+  --percentiles 15 85
 
 # 2. Export to C header
 python3 scripts/export_to_c_header.py \
-  --checkpoint models/chita32_2bit.bin \
-  --output firmware/esp32/main/model_weights.h
+  --checkpoint models/chita32_2bit_int8.bin \
+  --output ~/esp32-chita32-test/main/chita32_weights_trained.h \
+  --model-name chita32
 
-# 3. Flash to ESP32-S3 (see ESP32_DEPLOYMENT_GUIDE.md)
-cd firmware/esp32
+# 3. Build and flash to ESP32-S3
+cd ~/esp32-chita32-test
+source ~/esp-idf-v5.1/export.sh
 idf.py build
-idf.py -p /dev/ttyUSB0 flash monitor
+idf.py -p /dev/cu.usbmodem1101 flash monitor
 ```
 
-See **[ESP32_DEPLOYMENT_GUIDE.md](ESP32_DEPLOYMENT_GUIDE.md)** for complete instructions.
+See **[ESP32_HARDWARE_TESTING.md](ESP32_HARDWARE_TESTING.md)** for complete hardware testing instructions.
 
 ## 📊 Architecture
 
@@ -96,9 +99,11 @@ chita-32/
 
 ## 📚 Documentation
 
-- **[ESP32_DEPLOYMENT_GUIDE.md](ESP32_DEPLOYMENT_GUIDE.md)**: ESP32 deployment
-- **[DEPLOYMENT_SUMMARY.md](DEPLOYMENT_SUMMARY.md)**: Quick summary
-- **[paper/latex/chita32_neurips_full.pdf](paper/latex/chita32_neurips_full.pdf)**: Research paper
+- **[ESP32_HARDWARE_TESTING.md](ESP32_HARDWARE_TESTING.md)**: Complete hardware testing guide with ESP32-S3
+- **[ESP32_DEPLOYMENT_GUIDE.md](ESP32_DEPLOYMENT_GUIDE.md)**: ESP32 deployment instructions
+- **[DEPLOYMENT_SUMMARY.md](DEPLOYMENT_SUMMARY.md)**: Quick deployment summary
+- **[ESP32_TEST_RESULTS.md](ESP32_TEST_RESULTS.md)**: Progressive testing results (18/18 tests passed)
+- **[paper/latex/chita32_neuroisp_full.pdf](paper/latex/chita32_neuroisp_full.pdf)**: Research paper
 
 ## 🔬 Paper
 
@@ -130,4 +135,13 @@ MIT License
 
 ---
 
-**Status**: ✅ Ready for deployment | 🎯 Hardware testing in progress
+## 🔄 Current Status
+
+- ✅ **Model Training**: Complete (1.73 perplexity achieved)
+- ✅ **Quantization**: Complete (2-bit ternary, 85% sparsity)
+- ✅ **Hardware Validation**: Complete (18/18 unit tests passed on ESP32-S3)
+- ✅ **Inference Engine**: Verified (59 ms/token, 380 KB RAM free)
+- 🔄 **Text Generation**: Ready (trained weights exported)
+- ⏳ **Display Integration**: Pending (LVGL + ST7789V2)
+
+**Last Updated**: 2025-10-27 | **Branch**: `esp32-tiny-llm`
